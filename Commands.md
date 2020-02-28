@@ -1,5 +1,31 @@
 # Bot Commands
 All commands start with `k!` by default.
+  * [Bot Administration / General](#bot-administration---general)
+    + [Help](#help)
+    + [Authorize](#authorize)
+    + [Addreport](#addreport)
+    + [Setfeed](#setfeed)
+    + [Memeon](#memeon)
+    + [Yeet](#yeet)
+  * [DDR Specific Commands](#ddr-specific-commands)
+    + [Lookup](#lookup)
+    + [Search](#search)
+  * [Screenshot Management Commands](#screenshot-management-commands)
+    + [Link](#link)
+    + [Auto](#auto)
+    + [Scores](#scores)
+  * [DDR Genie / Score DB Commands](#ddr-genie---score-db-commands)
+    + [Genie](#genie)
+    + [Top](#top)
+    + [Leaderboard](#leaderboard)
+    + [Show](#show)
+    + [Screenshot](#screenshot)
+    + [Redo](#redo)
+    + [CSV](#csv)
+    + [Manual](#manual)
+  * [Meme Commands](#meme-commands)
+    + [Meme](#meme)
+
 ## Bot Administration / General
 ### Help
 `k!help` - Shows the command list and some basic info about the bot.
@@ -25,7 +51,7 @@ All commands start with `k!` by default.
 `k!auto [on|off]` - Allows the user to turn on or off auto mode. In auto mode, screenshots will be DMed to the user as they're taken. If DDR-GENIE is enabled on the bot, their screenshots will be parsed and logged in the bot's score database as well. This will silently fail during e-amusement maintenance. (Though after maintenance will resume automatically)
 ### Scores
 `k!scores (all)` - Fetches any unexpired screenshots from e-amusement and shows them to the channel. If a screenshot has been fetched before, it will not repost new ones. To override this, add the optional `all` argument. If DDR-GENIE is enabled on the bot, their screenshots will be parsed and logged in the bot's score database as well. This will not work during e-amusement maintenance.
-## [DDR Genie](https://github.com/cyberkitsune/DDRGenie) / Score DB Commands
+## DDR Genie / Score DB Commands
 ### Genie
 `k!genie [screenshot_url] - Fetches the screenshot from the screenshot URL and uses DDR-GENIE to parse it and display a bot scorecard. Good for testing how well genie is working
 ### Top
