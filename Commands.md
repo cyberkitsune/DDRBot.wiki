@@ -14,7 +14,7 @@ All commands start with `k!` by default.
     + [Link](#link)
     + [Auto](#auto)
     + [Scores](#scores)
-  * [DDR Genie / Score DB Commands](#ddr-genie---score-db-commands)
+  * [DDR Genie / Score DB Commands](#ddr-genie--score-db-commands)
     + [Genie](#genie)
     + [Top](#top)
     + [Leaderboard](#leaderboard)
